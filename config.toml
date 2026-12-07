@@ -13,7 +13,6 @@ build_search_index = false
 smart_punctuation = true
 
 [markdown.highlighting]
-highlight_code = true
 style = "inline"
 light_theme = "gruvbox-light-hard"
 dark_theme = "gruvbox-dark-hard"
